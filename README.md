@@ -1,8 +1,10 @@
 # Claude Code configuration
 
-Portable copy of my `~/.claude` folder (rules, agents, commands, skills, hooks scripts, memory).
+Public copy of my `~/.claude` folder: rules, agents, commands, skills and hooks scripts. My full version, with my memory and notes, stays in a private repository.
 
 ## Restore on a new machine
+
+If you already have a `~/.claude`, do not clone over it: clone into another folder (for example `~/claude-config-source`) and copy only what you want.
 
 ```bash
 git clone git@github.com:Zoubeir23/claude-config.git ~/.claude
@@ -25,5 +27,5 @@ and [scripts/mesh](scripts/mesh/README.md).
 ## Not included (on purpose)
 
 Credentials (`~/.claude.json`, `.credentials.json`), `settings.json` (project-specific data),
-history, sessions, projects transcripts, caches, `node_modules`, `agent-memory`, synced skills.
+history, sessions, project transcripts, memory notes (`projects/`), plugin install paths, caches, `node_modules`, `agent-memory`, synced skills.
 The `.gitignore` is a whitelist: new files are ignored unless explicitly allowed.

@@ -16,15 +16,6 @@
 !/package-manager.json
 !/.agents/
 !/scripts/
-!/plugins/
-/plugins/*
-!/plugins/installed_plugins.json
-!/plugins/known_marketplaces.json
-!/projects/
-/projects/*
-!/projects/-Users-zoubeir--claude/
-/projects/-Users-zoubeir--claude/*
-!/projects/-Users-zoubeir--claude/memory/
 
 # Never
 node_modules/
